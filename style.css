@@ -1,0 +1,187 @@
+/* GENERAL DESIGN */
+body {
+    .profile-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.profile-pic {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #66c2ff;
+    box-shadow: 0 0 25px rgba(102, 194, 255, 0.8);
+}
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+    background: linear-gradient(135deg, #f0fafd, #e0f7fa);
+    margin: 0;
+    padding: 40px 20px;
+    text-align: center;
+    color: #006064;
+    transition: background 0.4s, color 0.4s;
+}
+
+h1 {
+    font-size: 46px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin-bottom: 40px;
+    color: #00838f;
+}
+
+/* FLEXBOX LAYOUT */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px; /* Increased gap for a more spacious feel */
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+/* MODERNIZED SHAPES & CARDS */
+.intro,
+.skills,
+.gallery,
+.contact {
+    background: white;
+    padding: 35px; /* Larger padding for an open view */
+    border-radius: 8px; /* Sleeker, less rounded sharp corners */
+    flex: 1 1 400px; /* Increased minimum size of cards */
+    max-width: 580px;
+    box-shadow: 0 10px 25px rgba(0, 184, 212, 0.1);
+    border-top: 5px solid #00b8d4; /* Top accent bar */
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.intro:hover,
+.skills:hover,
+.gallery:hover,
+.contact:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 184, 212, 0.2);
+}
+
+h2 {
+    color: #00b8d4;
+    font-size: 26px;
+    margin-top: 0;
+}
+
+/* IMAGE GALLERY SHAPE */
+img {
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+    border-radius: 6px;
+    border: 3px solid #00b8d4;
+    padding: 5px;
+    background: white;
+}
+
+/* CYAN BUTTONS */
+button {
+    background: #00b8d4;
+    color: white;
+    border: none;
+    padding: 14px 28px; /* Bigger button sizes */
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    letter-spacing: 0.5px;
+    transition: background 0.3s, transform 0.1s;
+}
+
+button:hover {
+    background: #0097a7;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+#darkModeBtn {
+    margin-bottom: 30px;
+    background: #006064;
+}
+
+#darkModeBtn:hover {
+    background: #00838f;
+}
+
+/* LISTS & FOOTER */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    margin: 12px 0;
+    font-size: 19px;
+}
+
+footer {
+    margin-top: 50px;
+    font-weight: bold;
+    color: #0097a7;
+}
+
+/* FUTURISTIC DARK MODE COLOR ALTERATIONS */
+.dark-mode {
+    background: linear-gradient(135deg, #0a1118, #121e2b);
+    color: #e0f7fa;
+}
+
+.dark-mode h1 {
+    color: #00e5ff;
+}
+
+.dark-mode .intro,
+.dark-mode .skills,
+.dark-mode .gallery,
+.dark-mode .contact {
+    background: #16222f;
+    color: #b0bec5;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    border-top: 5px solid #00e5ff;
+}
+
+.dark-mode h2, 
+.dark-mode strong {
+    color: #00e5ff;
+}
+
+.dark-mode img {
+    border-color: #00e5ff;
+    background: #16222f;
+}
+
+.dark-mode button {
+    background: #00e5ff;
+    color: #0a1118;
+}
+
+.dark-mode button:hover {
+    background: #33ebff;
+}
+
+.dark-mode #darkModeBtn {
+    background: #16222f;
+    color: #00e5ff;
+    border: 1px solid #00e5ff;
+}
+
+/* RESPONSIVE LAYOUTS */
+@media (max-width: 768px) {
+    h1 { font-size: 36px; }
+    .intro, .skills, .gallery, .contact { flex: 1 1 100%; }
+}
+
+@media (max-width: 480px) {
+    body { padding: 20px 10px; }
+    h1 { font-size: 30px; }
+    button { width: 100%; }
+}
